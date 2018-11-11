@@ -1,3 +1,4 @@
+[Classes](#classes)
 ## Classes
 Classes are the foundation of object-oriented programming.
 Classes represent real-world things you want to model in your programs: for example dogs, cars, and robots. 
